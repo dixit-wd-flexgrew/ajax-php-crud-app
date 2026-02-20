@@ -31,9 +31,7 @@ upload, duplicate checking, and dynamic UI updates using AJAX.
 
 ## 📂 Project Structure
 
-mini_ecommerce/ │ ├── admin/ │ ├── addProduct.php │ ├──
-addProductQuery.php │ ├── uploads/ │ └── products/ │ ├── assets/ │ ├──
-css/ │ ├── js/ │ ├── config/ │ └── database.php │ └── mini_ecommerce.sql
+???   pending   ???
 
 ------------------------------------------------------------------------
 
